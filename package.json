@@ -1,0 +1,21 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+  "description": "- Write test -> Run test -> Fail -> Minimum code to pass the test -> Pass -> Refactor -> Pass",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gopallchoudhary/testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gopallchoudhary/testing/issues"
+  },
+  "homepage": "https://github.com/gopallchoudhary/testing#readme"
+}
