@@ -1,0 +1,27 @@
+{
+  "name": "vitest-express-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/bin.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bin.js",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
