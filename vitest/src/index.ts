@@ -1,5 +1,6 @@
 import express, { Request, Response } from "express";
 import { z } from "zod";
+import { prismaClient } from "./db";
 
 export const app = express();
 
@@ -10,7 +11,7 @@ const sumInputSchema = z.object({
   b: z.number(),
 });
 
-app.post("/sum", (req: Request, res: Response) => {
+app.post("/sum", async (req: Request, res: Response) => {
   const parsedInput = sumInputSchema.safeParse(req.body);
 
   if (!parsedInput.success) {
@@ -19,5 +20,15 @@ app.post("/sum", (req: Request, res: Response) => {
   }
 
   const { a, b } = parsedInput.data;
-  res.json({ sum: a + b });
+  const answer = a + b;
+
+  const record = await prismaClient.sum.create({
+    data: {
+      a,
+      b,
+      result: answer,
+    },
+  });
+
+  res.json({ sum: answer, id: record.id });
 });
