@@ -5,7 +5,9 @@
   "main": "dist/bin.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/bin.js"
+    "start": "node dist/bin.js",
+    "test": "vitest",
+    "test:integration": "./scripts/run-integration.sh"
   },
   "keywords": [],
   "author": "",
