@@ -3,9 +3,8 @@ import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { app } from "../index";
 import { prismaClient } from "../db";
 
-console.log(prismaClient.sum.create)
 
-vi.mock("../db")
+
 
 
 

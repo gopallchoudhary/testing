@@ -24,8 +24,8 @@ app.post("/sum", async (req: Request, res: Response) => {
 
   const record = await prismaClient.sum.create({
     data: {
-      a,
-      b,
+      a: b,
+      b: a,
       result: answer,
     },
   });
