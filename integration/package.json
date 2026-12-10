@@ -7,7 +7,7 @@
     "build": "tsc",
     "start": "node dist/bin.js",
     "test": "vitest",
-    "test:integration": "./scripts/run-integration.sh"
+    "test:integration": "bash ./scripts/run-integration.sh"
   },
   "keywords": [],
   "author": "",
@@ -21,7 +21,9 @@
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
+    "@types/supertest": "^7.2.1",
     "prisma": "^6.19.3",
+    "supertest": "^7.3.2",
     "typescript": "^6.0.3"
   }
 }
