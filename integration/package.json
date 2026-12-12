@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/bin.js",
-    "test": "vitest",
+    "test": "vitest run",
     "test:integration": "bash ./scripts/run-integration.sh"
   },
   "keywords": [],
